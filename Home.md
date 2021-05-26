@@ -301,3 +301,39 @@ Y hacemos clic en el botón de **Create VPN Connection**.
 * IP GCP -> 169.254.20.2
 * IP Broadcast -> 169.254.20.3
 
+Ahora podemos revisar el estatus del túnel en la pestaña de **Tunnel Details** en el túnel creado:
+
+![Detalle del túnel creado](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/24.png)
+
+Ahora copiamos y reservamos la dirección de **Outside IP Address** que es nuestra dirección IP pública del túnel de AWS y la necesitaremos para configurar el túnel desde GCP.
+
+El último paso de configuración en AWS es activar la propagación de rutas dinámicas de BGP en nuestra tabla de enrutamiento, para ello vamos a **VPC -> Route Tables**, luego seleccionamos tabla de enrutamiento y hacemos clic en la pestaña de **Route Propagation** para después hacer clic en el botón de **Edit Route Propagation** y seleccionamos la opción de **Enable** y damos clic en el botón de **Save**.
+
+Ahora en la consola de GCP vamos a **NETWORKING -> Hybrid Connectivity -> VPN -> Cloud VPN Tunnels** y hacemos clic en el botón de **Create VPN Tunnel**.
+
+Seleccionamos el **VPN Gateway** ya creado y damos clic en el botón de **Continue** y después configuramos el túnel según lo siguiente:
+
+![Configuración del túnel entre AWS y GCP](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/25.png)
+
+Ahora creamos el **BGP Session** según lo siguiente:
+
+![Configuración del BGP Session de AWS en GCP](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/26.png)
+
+Y hacemos clic en el botón de **CREATE**.
+
+Ya con esto tendríamos conectados AWS con GCP, para confirmar esto revisamos en GCP el estatus del túnel y la sesión de BGP en la sección de **Cloud VPN Tunnel**; en AWS podemos revisar en él **Tunnel Details** el estatus de conexión.
+
+**NOTA:** AWS puede llegar a tardar en mostrar el estatus correcto un poco, **NO** se refresca de forma automática, así pues hay que darle clic en el ícono de refrescar al lado del ícono en forma de engranaje en la parte superior derecha cada cierto tiempo.
+
+Para revisar las rutas propagadas en AWS debemos ir a **VPC -> Route Tables -> Routes** y podremos ver la ruta aprendida por BGP de GCP, para el caso de GCP podemos ver la ruta de AWS en **NETWORKING -> Hybrid Connectivity -> VPN -> Cloud VPN tunnels** y las rutas aprendidas en **NETWORKING -> VPC Network -> Routes -> DYNAMIC**.
+
+## Prueba final
+Podemos crear unas instancias en cada nube pública y hacer ping entre ellas.
+
+### AWS
+
+### Azure
+
+### Google Cloud
+
+Con esto terminamos la guía de configuración de VPN Multi Cloud con protocolo dinámico BGP.
