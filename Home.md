@@ -90,3 +90,108 @@ Debería quedar parecido a la siguiente imagen:
 Vamos a crear una regla de firewall que permita la conexión de SSH y el protocolo ICMP en la VPC creada, para ello vamos a **NETWORKING -> VPC Network -> Firewall** y hacemos clic en **CREATE FIREWALL RULE**
 
 ![Botón de CREATE FIREWALL RULE](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/6.png)
+
+Allí deberemos configurar lo siguiente:
+
+* Name
+* Network
+* Targets
+* Source filter
+* Source IP ranges
+* Specified protocols and ports
+
+Dónde configuré lo siguiente:
+
+* Name -> allow-ssh-icmp
+* Network -> my-private-vpc-chamo
+* Targets -> All instances in the network
+* Source filter -> IP ranges
+* Source IP ranges -> 0.0.0.0/0
+* Specified protocols and ports -> tcp: 22 y other protocols: icmp
+
+![Configuración de la regla de firewall](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/7.png)
+
+Y hacemos clic en el botón de **CREATE**
+
+**NOTA:** Para poder agregar la regla de firewall al VPC creado, debemos esperar el proceso de creación del mismo, sino no aparecerá en la opción de **Network**.
+
+Ahora vamos a reservar dos (2) IP públicas para nuestro **VPN Gateway de Google Cloud**, para ello vamos a **NETWORKING -> VPC Network -> External IP addresses** y hacemos clic en **RESERVE STATIC ADDRESS** y nos solicitará lo siguiente:
+
+* Name
+* Region
+
+Reservaremos la IP pública para el **VPN Gateway de GCP** según lo siguiente y hacemos clic en el botónb de **RESERVE**:
+
+![Reserva de IP pública para conexión entre GCP y Azure](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/8.png)
+
+**NOTA:** Google cobra por IP pública NO asignada o utilizada.
+
+Ahora vamos a crear el VPN Gateway en GCP, para ello vamos a **NETWORKING -> Hybrid Connectivity -> VPN** y hacemos clic en el botón de **Create VPN Connection**.
+
+Nos mostrará dos opciones, nosotros seleccionaremos **Classic VPN** y haremos clic en el botón de **CONTINUE**.
+
+![Selección de Classic VPN](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/9.png)
+
+Allí tendremos que configurar dos partes:
+
+* Google Compute Engine VPN gateway
+* Tunnels
+
+Para **Google Compute Engine VPN gateway** debemos configurar lo siguiente:
+
+* Name
+* Network
+* Region
+* IP Address
+
+La configuración debe ser parecida según lo siguiente:
+
+![Configuración de Google VPN Gateway](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/10.png)
+
+Para **Tunnels** debemos configurar lo siguiente:
+
+* Name
+* Remote peer IP address
+* IKE pre-shared key
+* Cloud Router
+* BGP Session
+
+**NOTA:** En el caso del **Cloud Router** al no estar creado, lo hacemos haciendo clic en la opción de **Create New Router**.
+
+Vamos a configurar la primera conexión entre Google Cloud y Azure de la siguiente manera:
+
+* Name -> gcp-azure-vpn-gateway-tunnel-1
+* Remote peer IP Address (IP pública del Virtual Network Gateways de Azure) -> En mi caso es la 
+52.143.184.191
+* IKE pre-shared key -> MyS3CuRiTyP4550W0rD
+
+**NOTA:** Yo coloqué una de forma de ejemplo para facilitar la demostración PERO es SUPER IMPORTANTE colocar una key suficientemente fuerte que no sea fácil de adivinar y además almacenarla en un lugar seguro para cualquier consulta, además de tener una key por cada túnel.
+
+Seleccionamos la creación del **Cloud Router** y debería ser parecida a la siguiente:
+
+![Configuración de Cloud Router en Google Cloud](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/11.png)
+
+Para ** BGP Session** debemos rellenar lo siguiente:
+
+* Name
+* Peer ASN
+* Cloud Router BGP IP
+* BGP peer IP
+
+Donde:
+
+* Name -> gcp-azure
+* Peer ASN -> 65002
+* Cloud Router BGP IP -> 169.254.21.2
+* BGP peer IP -> 169.254.21.1
+
+Luego hacemos clic en el botón de **SAVE AND CONTINUE**.
+
+La configuración del túnel debería quedar parecida a la siguiente:
+
+![Configuración del Túnel](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/11.png)
+
+Cuando el túnel VPN y la sesión BGP entre Google Cloud y Azure este arriba veremos una salida parecida a la siguiente:
+
+![Salida de la configuración del túnel VPN entre GCP y Azure](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/12.png)
+
