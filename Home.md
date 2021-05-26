@@ -158,16 +158,16 @@ Para **Tunnels** debemos configurar lo siguiente:
 
 **NOTA:** En el caso del **Cloud Router** al no estar creado, lo hacemos haciendo clic en la opción de **Create New Router**.
 
-Vamos a configurar la primera conexión entre Google Cloud y Azure de la siguiente manera:
+Vamos a configurar **la primera conexión entre Google Cloud y Azure** de la siguiente manera:
 
 * Name -> gcp-azure-vpn-gateway-tunnel-1
 * Remote peer IP Address (IP pública del Virtual Network Gateways de Azure) -> En mi caso es la 
 52.143.184.191
 * IKE pre-shared key -> MyS3CuRiTyP4550W0rD
 
-**NOTA:** Yo coloqué una de forma de ejemplo para facilitar la demostración PERO es SUPER IMPORTANTE colocar una key suficientemente fuerte que no sea fácil de adivinar y además almacenarla en un lugar seguro para cualquier consulta, además de tener una key por cada túnel.
+**NOTA:** Yo coloqué el IKE pre-shared key de una forma de ejemplo para facilitar la demostración **PERO es SUPER IMPORTANTE colocar una key suficientemente fuerte** que no sea fácil de adivinar y además almacenarla en un lugar seguro para cualquier consulta, además de tener una key por cada túnel.
 
-Seleccionamos la creación del **Cloud Router** y debería ser parecida a la siguiente:
+A continuación seleccionamos la creación del **Cloud Router** y debería ser parecida a la siguiente:
 
 ![Configuración de Cloud Router en Google Cloud](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/11.png)
 
@@ -187,11 +187,52 @@ Donde:
 
 Luego hacemos clic en el botón de **SAVE AND CONTINUE**.
 
+![Configuración de BGP Session](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/12.png)
+
 La configuración del túnel debería quedar parecida a la siguiente:
 
-![Configuración del Túnel](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/11.png)
+![Configuración del Túnel](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/13.png)
 
-Cuando el túnel VPN y la sesión BGP entre Google Cloud y Azure este arriba veremos una salida parecida a la siguiente:
 
-![Salida de la configuración del túnel VPN entre GCP y Azure](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/12.png)
+### Tercer paso
+Regresamos a Azure para configurar dos cosas:
+
+* Local Network Gateways
+* Connections
+
+Para el **Local Network Gateways** debemos ir a la barra de búsqueda de Azure una vez escrito la frase hacer clic en la opción:
+
+![Resultado de búsqueda de Local Network Gateways](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/14.png)
+
+Nos mostrará el botón de **Create Local Network Gateways** en el cual haremos clic.
+
+El **Local Network Gateways** nos solicitará lo siguiente:
+
+* Name
+* IP address (Dirección IP de GCP)
+* Configure BGP settings (Qué debemos hacer clic)
+* Autonomous system number (ASN)
+* BGP peer IP address
+* Resource Group
+
+Debería quedar configurado parecido a lo siguiente:
+
+![Configuración del Local Network Gateways](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/15.png)
+
+**NOTA:** Recordemos que el Google Cloud podemos obtener la dirección pública necesaria en **BGP peer IP address** en **NETWORKING -> VPC Network -> External IP addresses**.
+
+Ahora vamos a configurar el **túnel entre Azure y GCP**, para ello vamos al **Virtual Gateway Networks** y hacemos clic en **Connetions** y después hacemos clic en la opción **+Add** ubicado en la parte superior.
+
+Nos solicitará lo siguiente:
+
+* Name
+* Connection Type
+* Local Network Gateways
+* Shared Key (PSK)
+* Enable BGP
+
+Dónde debemos seleccionar en **Connection Type** la opción de **Site-to-Site (IPSec)** y el **Local Network Gateways** anteriormente creado, la configuración debería quedar parecida a la siguiente:
+
+![Configuración del túnel entre Azure y GCP](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/16.png)
+
 
