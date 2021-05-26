@@ -165,13 +165,13 @@ Vamos a configurar **la primera conexión entre Google Cloud y Azure** de la sig
 52.143.184.191
 * IKE pre-shared key -> MyS3CuRiTyP4550W0rD
 
-**NOTA:** Yo coloqué el IKE pre-shared key de una forma de ejemplo para facilitar la demostración **PERO es SUPER IMPORTANTE colocar una key suficientemente fuerte** que no sea fácil de adivinar y además almacenarla en un lugar seguro para cualquier consulta, además de tener una key por cada túnel.
+**NOTA:** Yo coloqué esa IKE pre-shared key de ejemplo para facilitar la demostración **PERO es SUPER IMPORTANTE colocar una key suficientemente fuerte** que no sea fácil de adivinar y además almacenarla en un lugar seguro para cualquier consulta a futuro, también es recomendado tener una key por cada túnel.
 
 A continuación seleccionamos la creación del **Cloud Router** y debería ser parecida a la siguiente:
 
 ![Configuración de Cloud Router en Google Cloud](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/11.png)
 
-Para ** BGP Session** debemos rellenar lo siguiente:
+Para **BGP Session** debemos rellenar lo siguiente:
 
 * Name
 * Peer ASN
@@ -221,7 +221,7 @@ Debería quedar configurado parecido a lo siguiente:
 
 **NOTA:** Recordemos que el Google Cloud podemos obtener la dirección pública necesaria en **BGP peer IP address** en **NETWORKING -> VPC Network -> External IP addresses**.
 
-Ahora vamos a configurar el **túnel entre Azure y GCP**, para ello vamos al **Virtual Gateway Networks** y hacemos clic en **Connetions** y después hacemos clic en la opción **+Add** ubicado en la parte superior.
+Ahora vamos a configurar el **túnel entre Azure y GCP**, para ello vamos al **Virtual Gateway Networks** y hacemos clic en **Connections** y después hacemos clic en la opción **+Add** ubicado en la parte superior.
 
 Nos solicitará lo siguiente:
 
@@ -235,4 +235,69 @@ Dónde debemos seleccionar en **Connection Type** la opción de **Site-to-Site (
 
 ![Configuración del túnel entre Azure y GCP](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/16.png)
 
+Para verificar que efectivamente el túnel está arriba en Azure lo vemos en **Connections -> Essentials -> Status**:
+
+ ![Estatus de la conexión del túnel en Azure](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/17.png)
+
+Para ver las rutas aprendidas por BGP entre Azure y Google Cloud lo hacemos en **Virtual Network Gateways -> BGP peers**, podemos observar que esta la ruta de GCP 10.0.0.0/8:
+
+![Rutas aprendida de GCP por medio de BGP](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/18.png)
+
+En Google Cloud podemos ver el estatus del túnel en **NETWORKING -> Hybrid Connectivity -> VPN -> Cloud VPN tunnels** y las rutas aprendidas en **NETWORKING -> VPC Network -> Routes -> DYNAMIC**.
+
+
+### Cuarto paso
+Ahora vamos a VPC en AWS para crear lo siguiente:
+
+* Customer Gateways
+* Virtual Private Gateways
+* Site-to-Site VPN Connections
+
+Lo primero es crear el **Customer Gateways** de GCP, lo hacemos en **VPC -> Customer Gateways** y allí hacemos clic en el botón de **Create Customer Gateway** y colocamos lo siguiente:
+
+![Configuración del Customer Gateway](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/19.png)
+
+Y después hacemos clic en el botón de **Create Customer Gateway**.
+
+Ahora vamos a **VPC -> Virtual Private Gateways** y hacemos clic en el botón de **Create Virtual Private Gateways**, Colocamos cómo nombre en el **Name tag** **_aws_** y hacemos clic en la opción de **Custom ASN** y colocamos el ASN de AWS **65001** y damos clic en el botón de **Create Virtual Private Gateway**.
+
+![Configuración del Virtual Private Gateways](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/20.png)
+
+Luego de este paso tenemos que asociar el **Virtual Private Gateways** anteriormente creado con la **VPC** de AWS, para ello seleccionamos el **Virtual Private Gateways** y hacemos clic en el botón de **Actions** y seleccionamos **Attach to VPC**.
+
+![Asociar Virtual Private Gateways a la VPC](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/21.png)
+
+Una vez allí seleccionamos la VPC correspondiente y hacemos clic en el botón de **Yes, Attach**.
+
+Vamos a configurar la conexión, para ello vamos a **VPC -> Site-to-Site VPN Connections** y hacemos clic en el botón de **Create VPN Connection**, debemos rellenar lo siguiente:
+
+* Name tag
+* Virtual Private Gateway
+* Customer Gateway ID
+
+Debería configurarse parecido a lo siguiente:
+
+![Configuración del Virtual Private Gateway](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/22.png)
+
+En **Tunnel Options** debemos rellenar lo siguiente:
+
+* Inside IPv4 CIDR for Tunnel 1
+* Pre-Shared Key for Tunnel 1
+* Inside IPv4 CIDR for Tunnel 2
+* Pre-Shared Key for Tunnel 2
+
+**NOTA:** Para la demostración solamente vamos a conectar un solo túnel pero en producción se debe configurar en cada VPN (AWS, Azure y GCP) dos túneles por HA.
+
+Debería configurarse parecido a lo siguiente:
+
+![Configuración del túnel entre AWS y GCP](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/23.png)
+
+Y hacemos clic en el botón de **Create VPN Connection**.
+
+**NOTA:** En AWS el APIPA **SIEMPRE** se asigna la primera dirección de la subnet y esto **NO** se puede modificar, por ejemplo para el caso de nuestra configuración la subnet **169.254.20.0/30** tiene lo siguiente:
+
+* IP Network -> 169.254.20.0
+* IP AWS -> 169.254.20.1
+* IP GCP -> 169.254.20.2
+* IP Broadcast -> 169.254.20.3
 
