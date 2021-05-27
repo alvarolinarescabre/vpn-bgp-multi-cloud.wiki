@@ -200,9 +200,9 @@ Hacemos clic en el menú y vamos a: **NETWORKING -> VPC Network -> VPC Networks*
 Allí debemos rellenar las siguientes opciones:
 
 * Name
-* New subnet -> Name
-* New subnet -> Region
-* New subnet -> IP address range
+* Edit subnet -> Name
+* Edit subnet -> Region
+* Edit subnet -> IP address range
 
 Debería quedar parecido a la siguiente imagen:
 
