@@ -129,7 +129,7 @@ Podemos revisar el estatus del túnel en la pestaña de **Tunnel Details**, se o
 
 ![Detalle del túnel creado](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/9.png)
 
-Ahora copiamos y reservamos la dirección de **Outside IP Address** que es nuestra dirección IP pública del túnel de AWS y la necesitaremos para configurar el túnel desde GCP.
+Ahora copiamos y reservamos la dirección de **Outside IP Address** que es nuestra dirección IP pública del túnel de AWS y la necesitaremos para configurar el túnel desde Azure.
 
 El último paso de configuración en AWS es activar la propagación de rutas dinámicas de BGP en nuestra tabla de enrutamiento, para ello vamos a **VPC -> Route Tables**, luego seleccionamos tabla de enrutamiento y hacemos clic en la pestaña de **Route Propagation** para después hacer clic en el botón de **Edit Route Propagation** y seleccionamos la opción de **Enable** y damos clic en el botón de **Save**.
 
