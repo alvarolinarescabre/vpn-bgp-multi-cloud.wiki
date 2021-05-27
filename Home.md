@@ -235,7 +235,7 @@ Dónde configuré lo siguiente:
 
 Y hacemos clic en el botón de **CREATE**
 
-**NOTA:** Para poder agregar la regla de firewall al VPC creado, debemos esperar el proceso de creación del mismo, sino no aparecerá en la opción de **Network**.
+**NOTA:** Para poder agregar la regla de firewall al VPC, debemos esperar que terminé el proceso de creación de la VPC, sino no aparecerá en la opción de **Network**.
 
 Ahora vamos a reservar una IP pública para nuestro **VPN Gateway de Google Cloud**, para ello vamos a **NETWORKING -> VPC Network -> External IP addresses** y hacemos clic en **RESERVE STATIC ADDRESS** y nos solicitará lo siguiente:
 
