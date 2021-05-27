@@ -81,7 +81,7 @@ Lo primero es crear el **Customer Gateways** de Azure, lo hacemos en **VPC -> Cu
 
 Y después hacemos clic en el botón de **Create Customer Gateway**.
 
-Ahora vamos a **VPC -> Virtual Private Gateways** y hacemos clic en el botón de **Create Virtual Private Gateways**, Colocamos cómo nombre en el **Name tag** **_aws_** y hacemos clic en la opción de **Custom ASN** y colocamos el ASN de AWS **65001** y damos clic en el botón de **Create Virtual Private Gateway**.
+Ahora vamos a **VPC -> Virtual Private Gateways** y hacemos clic en el botón de **Create Virtual Private Gateways**, Colocamos cómo nombre en el **Name tag** **_aws_** y hacemos clic en la opción de **Custom ASN** y colocamos el ASN de AWS **65000** y damos clic en el botón de **Create Virtual Private Gateway**.
 
 ![Configuración del Virtual Private Gateways](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/5.png)
 
