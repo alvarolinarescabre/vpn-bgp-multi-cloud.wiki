@@ -45,8 +45,6 @@ Cómo nombre yo lo llamé **my-private-virtual-network** y aprovecho para crear 
 
 Vamos a eliminar el **Address Space** que esta por defecto (**10.0.0.0/16**) ya que este **_entraría en conflicto con el de GCP_**, para ello damos clic en el **ícono de la papelera a la derecha extrema** y creamos el rango correspondiente para Azure **192.168.0.0/16** según se muestra en el diagrama.
 
-![Cómo debe quedar la configuración del Virtual Network Gateways](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/2.png)
-
 Ahora creamos nuestra subred en la sección de abajo llamada **my-private-subnet-0** y cómo **Address Range** colocamos **192.168.0.0/24** y hacemos clic en el botón de **OK**.
 
 A continuación crearemos la IP pública que va a utilizar nuestro **Virtual Network Gateways**, para ello solamente colocamos el nombre, yo lo llamé **my-public-ip-address-vpn**
@@ -60,6 +58,7 @@ Para las cuales colocaremos la información mostrada en el diagrama, **Autonomou
 
 La configuración final sería parecida a la siguiente:
 
+![Cómo debe quedar la configuración del Virtual Network Gateways](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/2.png)
 
 Ahora hacemos clic en el botón de **Review + Create**, esto nos mostrará el resumen de lo configurado y para su creación hacemos clic en el botón de **Create**.
 
