@@ -358,4 +358,11 @@ Podemos crear unas instancias en cada nube pública y hacer ping entre ellas.
 ![Ping desde GCP](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/35.png)
 
 
+### Webinar
+
+Acá les dejo el enlace del webinar explicando los pasos a seguir:
+
+[Webinar en Youtube](https://www.youtube.com/watch?v=Hhlqp3n9SMw)
+
+
 Con esto terminamos la guía de configuración de VPN Multi Cloud con protocolo dinámico BGP.
