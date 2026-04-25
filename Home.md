@@ -103,9 +103,7 @@ Vamos a configurar la conexión, para ello vamos a **VPC -> Site-to-Site VPN Con
 
 Debería configurarse parecido a lo siguiente:
 
-![Configuración del Virtual Private Gateway](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/7.png)
-
-Para la demostración solamente vamos a conectar un solo túnel pero en producción se debe configurar en cada VPN (AWS, Azure y GCP) dos túneles por HA. 
+![Configuración del Virtual Private Gateway-00](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/7-a.png)
 
 En **Tunnel Options** debemos rellenar lo siguiente:
 
