@@ -93,7 +93,7 @@ Luego de este paso tenemos que asociar el **Virtual Private Gateways** anteriorm
 
 ![Asociar Virtual Private Gateways a la VPC](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/6.png)
 
-Una vez allí seleccionamos la VPC correspondiente y hacemos clic en el botón de **Yes, Attach**.
+Una vez allí seleccionamos la VPC correspondiente y hacemos clic en el botón de **Attach to VPC**.
 
 Vamos a configurar la conexión, para ello vamos a **VPC -> Site-to-Site VPN Connections** y hacemos clic en el botón de **Create VPN Connection**, debemos rellenar lo siguiente:
 
