@@ -62,7 +62,7 @@ La configuración final sería parecida a la siguiente:
 
 Ahora hacemos clic en el botón de **Review + Create**, esto nos mostrará el resumen de lo configurado y para su creación hacemos clic en el botón de **Create**.
 
-Como ya hemos comentados este proceso tardará entre 15 a 20 minutos aproximadamente. Cuando este terminado el proceso podemos hacer clic en el botón de **Go to Resources**.
+Como ya hemos comentados este proceso tardará 45 minutos aproximadamente. Cuando este terminado el proceso podemos hacer clic en el botón de **Go to Resources**.
 
 Del **Virtual Network Gateways** creado, vamos a copiar y reservar la IP pública del mismo ya que la necesitaremos mas adelante, se ubica en  **Public IP address** ubicado a la derecha de la sección de **Essentials**. En mi caso es la **20.73.154.193 (my-public-ip-address-vpn)**:
 
