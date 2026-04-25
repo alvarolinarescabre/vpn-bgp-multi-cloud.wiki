@@ -246,11 +246,13 @@ Ahora, en el próximo paso veremos las dos (2) IPs públicas del **VPN Gateway d
 
 ![Configuración de VPC en GCP-01](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/19.png)
 
-_**IMPORTANTE: AHORA VAMOS A AWS Para crear los Customer Gateways de GCP, como lo hicimos anteriormente en la guía para AWS, debería que dar finalmente así:**_
+_**IMPORTANTE: AHORA VAMOS A AWS Para crear los Customer Gateways  y Site-to-Site VPN Connections de GCP, como lo hicimos en el segundo paso anteriormente en la guía para AWS, debería que dar finalmente así:**_
 
 ![Configuración de la regla de firewall](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/20.png)
 
 _**IMPORTANTE NUEVAMENTE: AHORA REGRESAMOS A GCP Para crear los Peer VPN gateway de AWS de la siguiente manera:**_
+
+Hacemos clic en dice **Peer VPN Gateway Name** y seleccionamos **Create new peer VPN gateway**:
 
 ![Configuración de la regla de firewall](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/21.png)
 
