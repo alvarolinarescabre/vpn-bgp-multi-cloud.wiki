@@ -240,11 +240,11 @@ Allí debemos rellenar las siguientes opciones:
 
 Debería quedar parecido a la siguiente imagen:
 
-![Configuración de VPC en GCP](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/18.png)
+![Configuración de VPC en GCP-00](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/18.png)
 
-Ahora, en el próximo paso veremos las dos (2) IPs públicas del V**PN Gateway de GCP**:
+Ahora, en el próximo paso veremos las dos (2) IPs públicas del **VPN Gateway de GCP**:
 
-![Botón de CREATE FIREWALL RULE](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/19.png)
+![Configuración de VPC en GCP-01](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/19.png)
 
 Allí deberemos configurar lo siguiente:
 
