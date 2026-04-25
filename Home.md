@@ -232,16 +232,17 @@ Hacemos clic en el menú y vamos a: **Network Connectivity -> VPN** y hacemos cl
 
 Allí debemos rellenar las siguientes opciones:
 
-* Name
-* Edit subnet -> Name
-* Edit subnet -> Region
-* Edit subnet -> IP address range
+* VPN Gateway Name
+* Network
+* Region
+* VPN Gateway IP Version
+* VPN Gateway IP Stack Type
 
 Debería quedar parecido a la siguiente imagen:
 
 ![Configuración de VPC en GCP](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/18.png)
 
-Vamos a crear una regla de firewall que permita la conexión de SSH y el protocolo ICMP en la VPC creada, para ello vamos a **NETWORKING -> VPC Network -> Firewall** y hacemos clic en **CREATE FIREWALL RULE**
+Ahora, en el próximo paso veremos las dos (2) IPs públicas del V**PN Gateway de GCP**:
 
 ![Botón de CREATE FIREWALL RULE](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/19.png)
 
