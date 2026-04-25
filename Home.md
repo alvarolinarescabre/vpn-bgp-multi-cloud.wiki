@@ -77,7 +77,11 @@ Ahora vamos a VPC en AWS para crear lo siguiente:
 
 Lo primero es crear el **Customer Gateways** de Azure, lo hacemos en **VPC -> Customer Gateways** y allí hacemos clic en el botón de **Create Customer Gateway** y colocamos lo siguiente:
 
-![Configuración del Customer Gateway](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/4.png)
+![Configuración del Customer Gateway 1](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/4-a.png)
+
+Luego repetimos el mismo paso para la segunda IP pública:
+
+![Configuración del Customer Gateway 2](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/4-b.png)
 
 Y después hacemos clic en el botón de **Create Customer Gateway**.
 
