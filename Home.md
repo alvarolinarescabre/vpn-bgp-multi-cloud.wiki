@@ -244,7 +244,7 @@ Debería quedar parecido a la siguiente imagen:
 
 Ahora, en el próximo paso veremos las dos (2) IPs públicas del **VPN Gateway de GCP**:
 
-![Configuración de VPC en GCP-01](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/20.png)
+![Configuración de VPC en GCP-01](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/19.png)
 
 Allí deberemos configurar lo siguiente:
 
@@ -264,7 +264,7 @@ Dónde configuré lo siguiente:
 * Source IP ranges -> 0.0.0.0/0
 * Specified protocols and ports -> tcp: 22 y other protocols: icmp
 
-![Configuración de la regla de firewall](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/19.png)
+![Configuración de la regla de firewall](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/20.png)
 
 Y hacemos clic en el botón de **CREATE**
 
