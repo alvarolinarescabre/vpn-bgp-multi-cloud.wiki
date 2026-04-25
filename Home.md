@@ -184,7 +184,7 @@ _**Repetir estos pasos por cada IP pública de AWS y cada APIPA que nos falta, e
 
 **NOTA:** Recordemos que en AWS podemos obtener la dirección pública necesaria en **Outside IP Address** en **VPC -> Site-to-Site VPN Connections -> Tunnel Details**.
 
-Ahora vamos a configurar el **túnel entre Azure y AWS**, para ello vamos al **Virtual Gateway Networks** y hacemos clic en **Connections** y después hacemos clic en la opción **+Add** ubicado en la parte superior.
+Ahora vamos a configurar los **túneles entre Azure y AWS**, para ello vamos al **Virtual Gateway Networks** y hacemos clic en **Connections** y después hacemos clic en la opción **+Add** ubicado en la parte superior.
 
 Nos solicitará lo siguiente:
 
@@ -194,9 +194,13 @@ Nos solicitará lo siguiente:
 * Shared Key (PSK)
 * Enable BGP
 
-Dónde debemos seleccionar en **Connection Type** la opción de **Site-to-Site (IPSec)** y el **Local Network Gateways** anteriormente creado, la configuración debería quedar parecida a la siguiente:
+Dónde debemos seleccionar en **Connection Type** la opción de **Site-to-Site (IPSec)**, la configuración debería quedar parecida a la siguiente:
 
-![Configuración del túnel entre Azure y AWS](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/12.png)
+![Configuración del túnel entre Azure y AWS-00](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/12-a.png)
+
+Luego hacemos clic en el botón de **Settings**, y allí rellenamos la información del **Shared Key (PSK)** y del **BGP**:
+
+![Configuración del túnel entre Azure y AWS-01](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/12-b.png)
 
 Para verificar que efectivamente el túnel está arriba en Azure lo vemos en **Connections -> Essentials -> Status**:
 
