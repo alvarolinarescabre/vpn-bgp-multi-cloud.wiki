@@ -116,9 +116,9 @@ En **Tunnel Options** debemos rellenar lo siguiente:
 
 Debería configurarse parecido a lo siguiente:
 
-![Configuración del túnel entre AWS y Azure](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/7-b.png)
+![Configuración del túnel entre AWS y Azure-00](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/7-b.png)
 
-![Configuración del túnel entre AWS y Azure](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/7-c.png)
+![Configuración del túnel entre AWS y Azure-01](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/7-c.png)
 
 Y hacemos clic en el botón de **Create VPN Connection** en cada paso.
 
@@ -131,11 +131,18 @@ Y hacemos clic en el botón de **Create VPN Connection** en cada paso.
 
 Podemos revisar el estatus del túnel en la pestaña de **Tunnel Details**, se observa que aún **NO** esta arriba el túnel:
 
-![Detalle del túnel creado](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/9.png)
+![Detalle del túnel creado-00](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/9.png)
 
-Ahora copiamos y reservamos la dirección de **Outside IP Address** que es nuestra dirección IP pública del túnel de AWS y la necesitaremos para configurar el túnel desde Azure.
+Ahora copiamos y reservamos la dirección de **Outside IP Address** que es nuestra dirección IP pública del túnel de AWS y la necesitaremos para configurar el primer túnel desde Azure.
 
-_**Estos pasos hay que repetirlos para el segundo túnel.**_
+**NOTA IMPORTANTE**: Hay que crear una segunda **VPN Connections** para el segundo túnel, repitiendo los pasos anteriores, _pero_ cambiando la IP pública y las APIPAs.
+
+![Configuración del túnel entre AWS y Azure-02](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/9-a.png)
+
+![Configuración del túnel entre AWS y Azure-03](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/9-b.png)
+
+![Detalle del túnel creado-01](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/9-c.png)
+
 
 El último paso de configuración en AWS es activar la propagación de rutas dinámicas de BGP en nuestra tabla de enrutamiento, para ello vamos a **VPC -> Route Tables**, luego seleccionamos tabla de enrutamiento y hacemos clic en la pestaña de **Route Propagation** para después hacer clic en el botón de **Edit Route Propagation** y seleccionamos la opción de **Enable** y damos clic en el botón de **Save**.
 
