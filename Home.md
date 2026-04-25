@@ -310,28 +310,7 @@ En **AWS** también están arriba:
 
 ![Configuración de BGP Session-04](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/32.png)
 
-
-
-
-
-
-
-La configuración del túnel debería quedar parecida a la siguiente:
-
-![Configuración del Túnel](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/29.png)
-
-### Revisión de rutas
-En AWS podemos ver las rutas aprendidas en **VPC -> Route Tables** seleccionando la tabla de ruta correspondiente y clic en la pestaña de **Routes**.
-
-![Rutas aprendidas en AWS](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/30.png)
-
-En Azure podemos ver las rutas aprendidas en **Virtual Network Gateways -> BGP peers**.
-
-![Rutas aprendidas en Azure](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/31.png)
-
-En Google Cloud podemos ver las rutas aprendidas en **NETWORKING -> VPC Network -> Routes -> DYNAMIC**.
-
-![Rutas aprendidas en GCP](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/32.png)
+![Configuración de BGP Session-05](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/32-a.png)
 
 ## Prueba final
 Podemos crear unas instancias en cada nube pública y hacer ping entre ellas.
