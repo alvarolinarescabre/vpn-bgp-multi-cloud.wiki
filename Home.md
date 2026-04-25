@@ -268,25 +268,20 @@ _**IMPORTANTE NUEVAMENTE: AHORA REGRESAMOS A GCP Para crear los Peer VPN gateway
 
 Hacemos clic en dice **Peer VPN Gateway Name** y seleccionamos **Create new peer VPN gateway**:
 
-![Configuración de la regla de firewall](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/21.png)
+![Configuración de GCP en AWS-01](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/21.png)
+
+Y rellenamos las cuatro (4) IPs de AWS:
+
+![Configuración de GCP en AWS-02](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/22.png)
 
 
-Ahora vamos a reservar una IP pública para nuestro **VPN Gateway de Google Cloud**, para ello vamos a **NETWORKING -> VPC Network -> External IP addresses** y hacemos clic en **RESERVE STATIC ADDRESS** y nos solicitará lo siguiente:
 
-* Name
-* Region
 
-Reservaremos la IP pública para el **VPN Gateway de GCP** según lo siguiente y hacemos clic en el botón de **RESERVE**:
 
-![Reserva de IP pública para conexión entre GCP y Azure](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/21.png)
 
-**NOTA:** Google cobra por IP pública NO asignada o utilizada.
 
-Ahora vamos a crear el VPN Gateway en GCP, para ello vamos a **NETWORKING -> Hybrid Connectivity -> VPN** y hacemos clic en el botón de **Create VPN Connection**.
 
-Nos mostrará dos opciones, nosotros seleccionaremos **Classic VPN** y haremos clic en el botón de **CONTINUE**.
 
-![Selección de Classic VPN](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/22.png)
 
 Allí tendremos que configurar dos partes:
 
