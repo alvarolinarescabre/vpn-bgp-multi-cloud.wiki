@@ -47,7 +47,7 @@ Vamos a eliminar el **Address Space** que esta por defecto (**10.0.0.0/16**) ya 
 
 Ahora creamos nuestra subred en la sección de abajo llamada **my-private-subnet-0** y cómo **Address Range** colocamos **192.168.0.0/24** y hacemos clic en el botón de **OK**.
 
-A continuación crearemos la IP pública que va a utilizar nuestro **Virtual Network Gateways**, para ello solamente colocamos el nombre, yo lo llamé **my-public-ip-address-vpn**
+A continuación crearemos la IP pública que va a utilizar nuestro **Virtual Network Gateways**, para ello solamente colocamos el nombre, yo lo llamé **my-public-ip-address-vpn-00 para la primera IP y my-public-ip-address-vpn-01 para la segunda IP.**
 
 Luego hacemos clic en la opción de **Enabled** de **Configure BGP** y nos mostrará dos opciones a rellenar:
 
