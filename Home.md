@@ -280,65 +280,30 @@ Luego hacemos clic en **Create & Continue** y pasamos a crear el **Cloud Router*
 
 Rellenamos el **Cloud Router** según lo siguiente:
 
-![Configuración de GCP en AWS-03](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/24.png)
+![Configuración de Google VPN Gateway](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/23-a.png)
 
-Ahora configuramos la sesión BGP de cada conexión:
+Después cada túnel de **AWS**_
+
+![Configuración de GCP en AWS-03](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/24.png)
 
 ![Configuración de GCP en AWS-04](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/25.png)
 
+![Configuración de GCP en AWS-05](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/26.png)
 
+![Configuración de GCP en AWS-06](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/27.png)
 
-
-
-
-
-
-
-**NOTA:** En **Customer Gateway ID** seleccionar el de GCP anteriormente creado.
-
-Ahora configuramos las opciones del túnel según lo siguiente:
-
-![Configuración del túnel en AWS](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/26.png)
-
-Terminamos en AWS y regresamos a la consola de GCP para continuar.
-
-Para **Tunnels** debemos configurar lo siguiente:
-
-* Name
-* Remote peer IP address
-* IKE pre-shared key
-* Cloud Router
-* BGP Session
-
-**NOTA:** En el caso del **Cloud Router** al no estar creado, lo hacemos haciendo clic en la opción de **Create New Router**.
-
-Vamos a configurar **la primera conexión entre Google Cloud y Azure** de la siguiente manera:
-
-* Name -> gcp-aws-vpn-gateway-tunnel-1
-* Remote peer IP Address (IP pública del Virtual Network Gateways de AWS) -> En mi caso es la 35.181.102.42
-* IKE pre-shared key -> MyS3CuRiTyP4550W0rD
-
-A continuación seleccionamos la creación del **Cloud Router** y debería ser parecida a la siguiente:
-
-![Configuración de Cloud Router en Google Cloud](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/27.png)
-
-Para **BGP Session** debemos rellenar lo siguiente:
-
-* Name
-* Peer ASN
-* Cloud Router BGP IP
-* BGP peer IP
-
-Donde:
-
-* Name -> gcp-aws
-* Peer ASN -> 65000
-* Cloud Router BGP IP -> 169.254.20.2
-* BGP peer IP -> 169.254.20.1
-
-Luego hacemos clic en el botón de **SAVE AND CONTINUE**.
+Ahora configuramos la sesión BGP de cada conexión:
 
 ![Configuración de BGP Session](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/28.png)
+
+
+
+
+
+
+
+
+
 
 La configuración del túnel debería quedar parecida a la siguiente:
 
