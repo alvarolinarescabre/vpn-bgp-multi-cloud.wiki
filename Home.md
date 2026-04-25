@@ -120,9 +120,9 @@ Debería configurarse parecido a lo siguiente:
 
 ![Configuración del túnel entre AWS y Azure](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/7-c.png)
 
-Y hacemos clic en el botón de **Create VPN Connection**.
+Y hacemos clic en el botón de **Create VPN Connection** en cada paso.
 
-**NOTA:** En AWS el APIPA **SIEMPRE** se asigna la primera dirección de la subnet y esto **NO** se puede modificar, por ejemplo para el caso de nuestra configuración la subnet **169.254.21.0/30** tiene lo siguiente:
+**NOTA:** En AWS el APIPA **SIEMPRE** se asigna la primera dirección de la subnet y esto **NO** se puede modificar, por ejemplo para el caso de nuestra configuración y tomando la subnet **169.254.21.0/30** tiene lo siguiente:
 
 * IP Network -> 169.254.21.0
 * IP AWS -> 169.254.21.1
