@@ -21,7 +21,7 @@ Además de tener diferenciado los ASN (**AWS: 65000**, **GCP: 65001** y **Azure:
 ### Primer paso
 Comenzamos con Azure ya que la creación del Virtual Network Gateways tarda en crearse apróximadamente unos 45 minutos.
 
-Una vez en [la consola de Azure](portal.azure.com) vamos a **hacer clic en el ícono de _Virtual Network Gateways_** para comenzar la configuración, el mismo lo podemos localizar en la barra de búsqueda de Azure, ubicada en el medio de arriba:
+Una vez en [la consola de Azure](https://portal.azure.com) vamos a **hacer clic en el ícono de _Virtual Network Gateways_** para comenzar la configuración, el mismo lo podemos localizar en la barra de búsqueda de Azure, ubicada en el medio de arriba:
 
 ![Búsqueda del Virtual Network Gateway](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/1.png)
 
