@@ -226,9 +226,9 @@ Para ver la ruta de Azure en AWS aprendida por BGP vamos a **VPC -> Route Tables
 ### Cuarto paso
 Vamos ahora a trabajar con Google Cloud y para ello lo primero que vamos hacer en crear la VPC y subnet necesaria como lo tenemos en el diagrama.
 
-Hacemos clic en el menú y vamos a: **NETWORKING -> VPC Network -> VPC Networks** y hacemos clic en el botón de **CREATE VPC NETWORK**.
+Hacemos clic en el menú y vamos a: **Network Connectivity -> VPN** y hacemos clic en el botón de **Create VPN Connection**.
 
-![Botón de CREATE VPC NETWORK](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/17.png)
+![Botón de Create VPN Connection](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/17.png)
 
 Allí debemos rellenar las siguientes opciones:
 
