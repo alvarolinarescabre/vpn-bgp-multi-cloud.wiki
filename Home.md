@@ -278,19 +278,21 @@ Luego hacemos clic en **Create & Continue** y pasamos a crear el **Cloud Router*
 
 ![Configuración de Google VPN Gateway](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/23.png)
 
+Rellenamos el **Cloud Router** según lo siguiente:
+
+![Configuración de GCP en AWS-03](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/24.png)
+
+Ahora configuramos la sesión BGP de cada conexión:
+
+![Configuración de GCP en AWS-04](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/25.png)
 
 
 
 
 
 
-Para poder configurar el túnel en GCP hay que primero configurar la VPN en AWS, para ello regresamos a la consola de AWS y vamos primero a **VPC -> Customer Gateway** para configurar la IP pública de GCP anteriormente creada:
 
-![Configuración de la IP pública de GCP en AWS](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/24.png)
 
-Ahora vamos a crear la conexión VPN entre AWS con GCP en **VPC -> Site-to-Site VPN Connections** y configuraremos lo siguiente:
-
-![Configuración conexión VPN entre AWS y GCP](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/25.png)
 
 **NOTA:** En **Customer Gateway ID** seleccionar el de GCP anteriormente creado.
 
