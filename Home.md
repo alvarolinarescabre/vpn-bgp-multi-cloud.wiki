@@ -207,7 +207,7 @@ Y para finalizar hacemos clic en el botón de **Create**:
 
 **NOTA**: Repetir estos pasos para cada conexión entre **Azure** y **AWS**.
 
-Para verificar que efectivamente el túnel está arriba en Azure lo vemos en **Connections -> Essentials -> Status**:
+Para verificar que efectivamente el túnel está arriba en Azure lo vemos en **Virtual Gateway Networks -> Connections -> Essentials -> Status**:
 
 ![Estatus de la conexión del túnel en Azure](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/13.png)
 
