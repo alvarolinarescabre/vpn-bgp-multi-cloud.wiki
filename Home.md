@@ -171,7 +171,9 @@ El **Local Network Gateways** nos solicitará lo siguiente:
 
 Debería quedar configurado parecido a lo siguiente:
 
-![Configuración del Local Network Gateways](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/11.png)
+![Configuración del Local Network Gateways-00](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/11-a.png)
+
+![Configuración del Local Network Gateways-01](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/11-b.png)
 
 **NOTA:** Recordemos que en AWS podemos obtener la dirección pública necesaria en **Outside IP Address** en **VPC -> Site-to-Site VPN Connections -> Tunnel Details**.
 
