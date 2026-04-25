@@ -175,7 +175,7 @@ Debería quedar configurado parecido a lo siguiente:
 
 ![Configuración del Local Network Gateways-01](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/11-b.png)
 
-_**Repetir estos pasos por cada IP pública de AWS y cada APIPA que nos falta, en total son cuatro (4) Local Netwrok Gateway:**_
+_**Repetir estos pasos por cada IP pública de AWS y cada APIPA que nos falta, en total son cuatro (4) Local Network Gateway:**_
 
 * aws-00
 * aws-01
