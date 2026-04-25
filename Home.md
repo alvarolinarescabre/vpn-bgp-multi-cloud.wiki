@@ -296,16 +296,19 @@ Ahora configuramos la sesión BGP de cada conexión:
 
 ![Configuración de BGP Session-01](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/29.png)
 
-Y repetimos el mismos paso para cada sesión BGP con los valores correspondiente de cada túnel de AWS.
+Y **repetimos** el mismos paso para cada sesión BGP con los valores correspondiente de cada túnel de **AWS**.
 
 Una vez rellenado todo los BGP sesión, hacemos clic en **Save BGP configuration**:
 
-![Configuración de BGP Session-04](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/30.png)
+![Configuración de BGP Session-02](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/30.png)
 
 Luego podemos observar en **GCP** que los túneles y la sessiónes **BGP** están arriba:
 
-![Configuración de BGP Session-04](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/31.png)
+![Configuración de BGP Session-03](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/31.png)
 
+En **AWS** también están arriba:
+
+![Configuración de BGP Session-04](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/32.png)
 
 
 
