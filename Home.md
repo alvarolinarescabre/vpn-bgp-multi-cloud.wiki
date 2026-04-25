@@ -135,7 +135,7 @@ Podemos revisar el estatus del túnel en la pestaña de **Tunnel Details**, se o
 
 Ahora copiamos y reservamos la dirección de **Outside IP Address** que es nuestra dirección IP pública del túnel de AWS y la necesitaremos para configurar el primer túnel desde Azure.
 
-**NOTA IMPORTANTE**: Hay que crear una segunda **VPN Connections** para el segundo túnel, repitiendo los pasos anteriores, _pero_ cambiando la IP pública y las APIPAs.
+**NOTA IMPORTANTE**: Hay que crear una segunda **VPN Connections** para el segundo túnel, repitiendo los pasos anteriores, _pero_ cambiando la segunda IP pública y las segundas APIPAs.
 
 ![Configuración del túnel entre AWS y Azure-02](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/9-a.png)
 
