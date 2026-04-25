@@ -175,6 +175,8 @@ Debería quedar configurado parecido a lo siguiente:
 
 ![Configuración del Local Network Gateways-01](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/11-b.png)
 
+_**Repetir estos pasos por cada IP pública de AWS y cada APIPA que nos falta**_
+
 **NOTA:** Recordemos que en AWS podemos obtener la dirección pública necesaria en **Outside IP Address** en **VPC -> Site-to-Site VPN Connections -> Tunnel Details**.
 
 Ahora vamos a configurar el **túnel entre Azure y AWS**, para ello vamos al **Virtual Gateway Networks** y hacemos clic en **Connections** y después hacemos clic en la opción **+Add** ubicado en la parte superior.
