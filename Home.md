@@ -64,7 +64,7 @@ Ahora hacemos clic en el botón de **Review + Create**, esto nos mostrará el re
 
 Como ya hemos comentados este proceso tardará 45 minutos aproximadamente. Cuando este terminado el proceso podemos hacer clic en el botón de **Go to Resources**.
 
-Del **Virtual Network Gateways** creado, vamos a copiar y reservar la IP pública del mismo ya que la necesitaremos mas adelante, se ubica en  **Public IP address** ubicado a la derecha de la sección de **Essentials**. En mi caso es la **20.73.154.193 (my-public-ip-address-vpn)**:
+Del **Virtual Network Gateways** creado, vamos a copiar y reservar la IP pública del mismo ya que la necesitaremos mas adelante, se ubica en  **Public IP address** ubicado en ** Virtual Network Gateway -> Settings -> Properties** a la derecha tendremos **First public IP address y Second public IP address**. En mi caso son las **172.189.32.252 (my-public-ip-address-vpn-00) y 20.19.23.171 (my-public-ip-address-vpn-01)**:
 
 ![Dirección IP pública del Virtual Network Gateways](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/3.png)
 
