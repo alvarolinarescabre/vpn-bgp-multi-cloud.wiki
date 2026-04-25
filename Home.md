@@ -246,13 +246,14 @@ Ahora, en el próximo paso veremos las dos (2) IPs públicas del **VPN Gateway d
 
 ![Configuración de VPC en GCP-01](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/19.png)
 
-_**AHORA VAMOS A AWS Para crear un C+ustomer Gateways como lo hicimos anteriormente en la guía, debería que dar finalmente así:**_
+_**IMPORTANTE: AHORA VAMOS A AWS Para crear los Customer Gateways de GCP, como lo hicimos anteriormente en la guía para AWS, debería que dar finalmente así:**_
 
 ![Configuración de la regla de firewall](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/20.png)
 
-Y hacemos clic en el botón de **CREATE**
+_**IMPORTANTE NUEVAMENTE: AHORA REGRESAMOS A GCP Para crear los Peer VPN gateway de AWS de la siguiente manera:**_
 
-**NOTA:** Para poder agregar la regla de firewall al VPC, debemos esperar que terminé el proceso de creación de la VPC, sino no aparecerá en la opción de **Network**.
+![Configuración de la regla de firewall](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/20.png)
+
 
 Ahora vamos a reservar una IP pública para nuestro **VPN Gateway de Google Cloud**, para ello vamos a **NETWORKING -> VPC Network -> External IP addresses** y hacemos clic en **RESERVE STATIC ADDRESS** y nos solicitará lo siguiente:
 
