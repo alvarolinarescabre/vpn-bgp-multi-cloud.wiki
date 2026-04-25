@@ -116,7 +116,9 @@ En **Tunnel Options** debemos rellenar lo siguiente:
 
 Debería configurarse parecido a lo siguiente:
 
-![Configuración del túnel entre AWS y Azure](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/8.png)
+![Configuración del túnel entre AWS y Azure](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/7-b.png)
+
+![Configuración del túnel entre AWS y Azure](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/7-c.png)
 
 Y hacemos clic en el botón de **Create VPN Connection**.
 
