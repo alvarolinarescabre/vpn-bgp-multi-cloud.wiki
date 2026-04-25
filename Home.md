@@ -129,7 +129,7 @@ Y hacemos clic en el botón de **Create VPN Connection** en cada paso.
 * IP Azure -> 169.254.21.2
 * IP Broadcast -> 169.254.21.3
 
-Podemos revisar el estatus del túnel en la pestaña de **Tunnel Details**, se observa que aún no esta arriba el túnel:
+Podemos revisar el estatus del túnel en la pestaña de **Tunnel Details**, se observa que aún **NO** esta arriba el túnel:
 
 ![Detalle del túnel creado](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/9.png)
 
