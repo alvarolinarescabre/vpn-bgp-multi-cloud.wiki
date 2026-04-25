@@ -246,23 +246,7 @@ Ahora, en el próximo paso veremos las dos (2) IPs públicas del **VPN Gateway d
 
 ![Configuración de VPC en GCP-01](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/19.png)
 
-Allí deberemos configurar lo siguiente:
-
-* Name
-* Network
-* Targets
-* Source filter
-* Source IP ranges
-* Specified protocols and ports
-
-Dónde configuré lo siguiente:
-
-* Name -> allow-ssh-icmp
-* Network -> my-private-vpc-chamo
-* Targets -> All instances in the network
-* Source filter -> IP ranges
-* Source IP ranges -> 0.0.0.0/0
-* Specified protocols and ports -> tcp: 22 y other protocols: icmp
+_**AHORA VAMOS A AWS Para crear un C+ustomer Gateways como lo hicimos anteriormente en la guía, debería que dar finalmente así:**_
 
 ![Configuración de la regla de firewall](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/20.png)
 
