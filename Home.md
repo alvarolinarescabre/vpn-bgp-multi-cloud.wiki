@@ -256,6 +256,14 @@ _**IMPORTANTE: AHORA VAMOS A AWS Para crear los Customer Gateways  y Site-to-Sit
 
 ![Configuración de GCP en AWS-00](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/20-c.png)
 
+Repetir este paso con el otro túnel de GCP también, pero con los valores correctos (gcp-01):
+
+![Configuración de GCP en AWS-00](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/20-d.png)
+
+![Configuración de GCP en AWS-00](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/20-e.png)
+
+![Configuración de GCP en AWS-00](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/20-f.png)
+
 _**IMPORTANTE NUEVAMENTE: AHORA REGRESAMOS A GCP Para crear los Peer VPN gateway de AWS de la siguiente manera:**_
 
 Hacemos clic en dice **Peer VPN Gateway Name** y seleccionamos **Create new peer VPN gateway**:
