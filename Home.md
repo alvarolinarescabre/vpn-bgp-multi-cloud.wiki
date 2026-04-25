@@ -13,7 +13,7 @@ El diagrama que vamos a utilizar para la conexión entre las nubes públicas se 
 
 Podemos ver en el diagrama qué tenemos las subredes privadas utilizando direccionamiento de [RFC 1918](https://es.wikipedia.org/wiki/Red_privada) (**AWS: 172.31.0.0/16**, **GCP: 10.0.0.0/8** y **Azure: 192.168.0.0/24**) y así no hacer overlapping entre los proveedores de nube pública.
 
-Además de tener diferenciado los ASN (**AWS: 65000**, **GCP: 65001** y **Azure: 65002**) de cada proveedor. Cómo también el direccionamiento [Link-Local](https://es.wikipedia.org/wiki/Direcci%C3%B3n_de_Enlace-Local) o también conocido como [APIPA](https://es.wikipedia.org/wiki/Automatic_Private_Internet_Protocol_Addressing#:~:text=Al%20no%20detectar%20la%20presencia,por%20la%20norma%20RFC%203330) (**Azure -> AWS: 169.254.21.* y 169.254.22.* ** | **GCP -> AWS: 169.254.23.* y 169.254.24.* **) para la comunicación de las sesiones BGP.
+Además de tener diferenciado los ASN (**AWS: 65000**, **GCP: 65001** y **Azure: 65002**) de cada proveedor. Cómo también el direccionamiento [Link-Local](https://es.wikipedia.org/wiki/Direcci%C3%B3n_de_Enlace-Local) o también conocido como [APIPA](https://es.wikipedia.org/wiki/Automatic_Private_Internet_Protocol_Addressing#:~:text=Al%20no%20detectar%20la%20presencia,por%20la%20norma%20RFC%203330) (**Azure -> AWS: 169.254.21.\* y 169.254.22.\* ** | **GCP -> AWS: 169.254.23.\* y 169.254.24.\* **) para la comunicación de las sesiones BGP.
 
 
 ## Configuración de la VPN con BGP
