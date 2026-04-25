@@ -143,7 +143,6 @@ Ahora copiamos y reservamos la dirección de **Outside IP Address** que es nuest
 
 ![Detalle del túnel creado-01](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/9-c.png)
 
-
 El último paso de configuración en AWS es activar la propagación de rutas dinámicas de BGP en nuestra tabla de enrutamiento, para ello vamos a **VPC -> Route Tables**, luego seleccionamos tabla de enrutamiento y hacemos clic en la pestaña de **Route Propagation** para después hacer clic en el botón de **Edit Route Propagation** y seleccionamos la opción de **Enable** y damos clic en el botón de **Save**.
 
 ![Configuración de la propagación del rutas BGP en AWS](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/9-d.png)
@@ -202,9 +201,11 @@ Luego hacemos clic en el botón de **Settings**, y allí rellenamos la informaci
 
 ![Configuración del túnel entre Azure y AWS-01](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/12-b.png)
 
+**NOTA**: Repetir estos pasos para cada conexión entre **Azure** y **AWS**.
+
 Para verificar que efectivamente el túnel está arriba en Azure lo vemos en **Connections -> Essentials -> Status**:
 
- ![Estatus de la conexión del túnel en Azure](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/13.png)
+![Estatus de la conexión del túnel en Azure](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/13.png)
 
 Para ver las rutas aprendidas por BGP entre Azure y AWS lo hacemos en **Virtual Network Gateways -> BGP peers**, podemos observar que esta la ruta de AWS 172.31.0.0/16:
 
