@@ -282,7 +282,7 @@ Rellenamos el **Cloud Router** según lo siguiente:
 
 ![Configuración de Google VPN Gateway](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/23-a.png)
 
-Después cada túnel de **AWS**_
+Después cada túnel de **AWS**:
 
 ![Configuración de GCP en AWS-03](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/24.png)
 
@@ -294,9 +294,21 @@ Después cada túnel de **AWS**_
 
 Ahora configuramos la sesión BGP de cada conexión:
 
-![Configuración de BGP Session](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/28.png)
+![Configuración de BGP Session-00](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/28.png)
 
+![Configuración de BGP Session-01](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/29.png)
 
+![Configuración de BGP Session-02](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/30.png)
+
+![Configuración de BGP Session-03](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/31.png)
+
+Una vez rellenado todo los BGP sesión, hacemos clic en **Save BGP configuration**:
+
+![Configuración de BGP Session-04](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/32.png)
+
+Luego podemos observar en **GCP** que los túneles y la sessiónes **BGP** están arriba:
+
+![Configuración de BGP Session-04](https://github.com/alvarolinarescabre/vpn-bgp-multi-cloud/blob/main/img/33.png)
 
 
 
