@@ -54,7 +54,7 @@ Luego hacemos clic en la opción de **Enabled** de **Configure BGP** y nos mostr
 * Autonomous system number (ASN)
 * Custom Azure APIPA BGP IP address
 
-Para las cuales colocaremos la información mostrada en el diagrama, **Autonomous system number (ASN): 65002** y **Custom Azure APIPA BGP IP address: 169.254.21.2**, aquí cabe destacar que Azure solamente permite como utilizar cómo direccionamiento APIPA las subredes 169.254.21.* y 169.254.22.*, fuero de esos rangos no funcionará.
+Para las cuales colocaremos la información mostrada en el diagrama, **Autonomous system number (ASN): 65002** y **Custom Azure APIPA BGP IP address: 169.254.21.2 | 169.254.21.6**, **Second Custom Azure APIPA BGP IP address: 169.254.22.2 | 169.254.22.6**, aquí cabe destacar que Azure solamente permite como utilizar cómo direccionamiento APIPA las subredes 169.254.21.* y 169.254.22.*, fuero de esos rangos no funcionará.
 
 La configuración final sería parecida a la siguiente:
 
